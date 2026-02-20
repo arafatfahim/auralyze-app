@@ -1,8 +1,10 @@
-# <img src="icon.png" alt="Auralyze Icon" width="100"/>
+# <img src="icon.png" alt="Auralyze Icon" width="500"/>
 
-# Auralyze App
+# Auralyze
 
 Auralyze is an intelligent audio/video transcription and analysis tool, with a special focus on the Bengali language. It enables users to transcribe audio and video files, perform advanced analysis, and export results in multiple formats.
+
+*Empowering Bengali language transcription and analysis with intelligence.*
 
 ## Features
 
@@ -34,4 +36,4 @@ Auralyze is an intelligent audio/video transcription and analysis tool, with a s
 </p>
 
 
-*Empowering Bengali language transcription and analysis with intelligence.*
+
