@@ -33,22 +33,5 @@ Auralyze is an intelligent audio/video transcription and analysis tool, with a s
    <img src="8.jpeg" alt="Showcase 8" width="300"/>
 </p>
 
-## Installation
-
-1. Clone this repository:
-   ```sh
-   git clone https://github.com/yourusername/auralyze-app.git
-   ```
-2. Follow the setup instructions in the project documentation to install dependencies and run the app.
-
-## Contributing
-
-Contributions are welcome! Please open issues or submit pull requests for improvements and bug fixes.
-
-## License
-
-This project is licensed under the MIT License.
-
----
 
 *Empowering Bengali language transcription and analysis with intelligence.*
